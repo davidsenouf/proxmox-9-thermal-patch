@@ -1,5 +1,7 @@
 # Proxmox 9.x Thermal UI Patch
 
+![Proxmox 9 Thermal Dashboard](PVEScreenshot.png)
+
 A lightweight, robust script to display CPU temperatures (including AMD Threadripper `k10temp` and Intel `coretemp`) directly on the Proxmox 9.x Web GUI Summary page.
 
 ## Why this exists
