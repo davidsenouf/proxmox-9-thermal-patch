@@ -19,7 +19,7 @@ sensors-detect --auto
 Run this single command directly in your **Proxmox Host shell** (do not run this inside a VM or LXC container):
 
 ```bash
-bash -c "$(wget -qO - https://raw.githubusercontent.com/YOUR-USERNAME/proxmox-9-thermal-patch/main/install.sh)"
+bash -c "$(wget -qO - https://raw.githubusercontent.com/davidsenouf/proxmox-9-thermal-patch/main/install.sh)"
 ```
 
 **Post-Install Step:** Once the script finishes, you must force a hard refresh in your web browser to load the new JavaScript:
@@ -30,7 +30,7 @@ bash -c "$(wget -qO - https://raw.githubusercontent.com/YOUR-USERNAME/proxmox-9-
 If you ever want to completely remove the patch and restore your original Proxmox Web GUI files, run this command:
 
 ```bash
-bash -c "$(wget -qO - https://raw.githubusercontent.com/YOUR-USERNAME/proxmox-9-thermal-patch/main/uninstall.sh)"
+bash -c "$(wget -qO - https://raw.githubusercontent.com/davidsenouf/proxmox-9-thermal-patch/main/uninstall.sh)"
 ```
 
 *(Remember to hard-refresh your browser again after uninstalling).*
